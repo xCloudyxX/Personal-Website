@@ -1,2 +1,2 @@
 # Personal-Website
-My own personal Website for contacts and etc..
+My own personal Website for contacts etc..
